@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" fill="none" role="img" aria-label="Hafnic Compute — Bare-metal operating systems for autonomous AI compute">
+  <defs>
+    <pattern id="hf-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#111111" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="hf-vignette" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.12"/>
+      <stop offset="68%" stop-color="#000000" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.86"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Chassis background -->
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="4" fill="#000000" stroke="#262626"/>
+  <rect x="1" y="1" width="1198" height="298" rx="3" fill="url(#hf-grid)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="3" fill="url(#hf-vignette)"/>
+
+  <!-- Hafnic Monochrome Corner Reticles -->
+  <path d="M 18 34 V 18 H 34" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="square"/>
+  <path d="M 1166 18 H 1182 V 34" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="square"/>
+  <path d="M 18 266 V 282 H 34" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="square"/>
+  <path d="M 1166 282 H 1182 V 266" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="square"/>
+
+  <!-- Top Telemetry Eyebrow -->
+  <text x="56" y="54" fill="#666666" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="2.2">00 // HAFNIC COMPUTE</text>
+
+  <!-- Top-Right Hardware Status Indicator -->
+  <rect x="932" y="38" width="212" height="24" rx="2" fill="#0A0A0A" stroke="#262626"/>
+  <rect x="946" y="47" width="6" height="6" fill="#22C55E"/>
+  <text x="962" y="54" fill="#A3A3A3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="1.4">STEALTH · ACTIVE BUILD</text>
+
+  <!-- Hafnic Octagonal Hardware Mark (exact geometry from hafnic-web favicon.svg) -->
+  <g transform="translate(56, 100) scale(1.4)">
+    <rect width="64" height="64" rx="4" fill="#080808" stroke="#1F1F1F" stroke-width="0.9"/>
+    <path d="M12 8H52L56 12V52L52 56H12L8 52V12L12 8Z" stroke="#333333" stroke-width="2"/>
+    <path d="M12 8H20M8 12V20M52 8H44M56 12V20M12 56H20M8 52V44M52 56H44M56 52V44" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="square"/>
+    <path d="M19 20V44M19 32H31M31 20V44" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="square"/>
+    <path d="M38 44V20H47M38 31H45" stroke="#A3A3A3" stroke-width="3.2" stroke-linecap="square"/>
+    <rect x="46" y="42" width="4" height="4" fill="#22C55E"/>
+  </g>
+
+  <!-- Wordmark + Atomic Number Badge + Tagline -->
+  <text x="176" y="148" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="600" letter-spacing="5">HAFNIC</text>
+
+  <rect x="386" y="119" width="78" height="26" rx="2" fill="#0D0D0D" stroke="#2A2A2A"/>
+  <text x="425" y="136" text-anchor="middle" fill="#A3A3A3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="1.2">Hf · 72</text>
+
+  <text x="176" y="184" fill="#A3A3A3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400" letter-spacing="0.2">Bare-metal operating systems for autonomous AI compute.</text>
+
+  <!-- Hairline Divider -->
+  <line x1="56" y1="230" x2="1144" y2="230" stroke="#1F1F1F" stroke-width="1"/>
+
+  <!-- Bottom Specification Strip (generous spacing across all OS monospace metrics) -->
+  <text x="56" y="262" fill="#666666" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.4">SYSTEM</text>
+  <text x="118" y="262" fill="#D4D4D4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.1">HYPERION</text>
+
+  <text x="218" y="262" fill="#333333" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">|</text>
+
+  <text x="242" y="262" fill="#666666" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.4">STACK</text>
+  <text x="296" y="262" fill="#D4D4D4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.1">ZERO UNIX · ZERO POSIX</text>
+
+  <text x="518" y="262" fill="#333333" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">|</text>
+
+  <text x="542" y="262" fill="#666666" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.4">ISOLATION</text>
+  <text x="634" y="262" fill="#D4D4D4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.1">HARDWARE CAPABILITY-BASED</text>
+
+  <text x="1144" y="262" text-anchor="end" fill="#666666" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.4">GITHUB.COM/HAFNIC-COMPUTE</text>
+</svg>
