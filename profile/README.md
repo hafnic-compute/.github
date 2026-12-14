@@ -11,7 +11,7 @@ Two products sit under one parent.
 
 | Product | Role |
 | :--- | :--- |
-| **Personal Compute Box** | Open-source single-node wedge: kernel, `HBP`, `libwasi`, `hypctl`, bootable x86 ISO/USB, and a thin RPC SDK. |
+| **Personal Compute Box** | Single-node wedge: kernel, `HBP`, `libwasi`, `hypctl`, bootable x86 ISO/USB, and a thin RPC SDK. |
 | **Hyperion Fabric** | Commercial multi-node bare-metal execution cluster for RL/eval verifier fleets, beside GPU training and inference racks. |
 
 Horizon 1 stays native ELF64 + AOT WASI. It does not contest general Python/bash/Chrome coding-agent sandboxes.
