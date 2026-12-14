@@ -33,4 +33,4 @@ Horizon 1 stays native ELF64 + AOT WASI. It does not contest general Python/bash
 
 Public materials: [hafnic.com](https://hafnic.com)
 
-<sub>HAFNIC COMPUTE · HAFNIC.COM</sub>
+<sub>HAFNIC COMPUTE · HYPERION EXECUTION PLANE</sub>
