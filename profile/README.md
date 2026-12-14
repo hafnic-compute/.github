@@ -27,7 +27,6 @@ Horizon 1 stays native ELF64 + AOT WASI. It does not contest general Python/bash
 | Real-world RLVR demo (Rust `std` symbolic math GRPO + 6/6 hostile suite) | **7,670.7 jobs/sec** (`5,000/5,000` AST math rollouts in `0.652 s`, `p99=11.09 ms`, `/etc/passwd` `ENOTCAPABLE`, **0 B** leak) — **1.28×** faster than unsandboxed local Linux `fork+exec` · `6/6` attacks (`while(1)` EDF hog w/ same-core benign `0.30–0.33 ms`, Ring-0 `#PF`, WASM OOB, `CSpace` escalation) contained |
 | Local pre-staged spawn (`p50`) | **0.34–0.76 ms** (`55.2×` faster than Firecracker `v1.18.0` `LoadSnapshot`, `89.2×` faster than Cold Boot, `171×` faster than Unikraft KVM, `214×` faster than Docker) |
 | Parallel sandbox density | **76.0 KiB** (16-way) · **256** live domains at **84.0 KiB**, **0 B** leak — **22.2×** denser than Firecracker `v1.18.0` `LoadSnapshot` (`1.65 MiB` PSS) · **95.5×** denser than Unikraft KVM (`7.09 MiB` PSS) |
-| Zero-syscall IPC | **39.6M msg/s** (`25 ns/msg`) |
 
 <sub>Firecracker v1.18.0, Docker and Unikraft comparisons use 256 or 64 rollouts. See BENCHMARKS.md §5 for full caveats.</sub>
 
